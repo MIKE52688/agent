@@ -1,0 +1,27 @@
+{
+  "work_order_no": "WO-SO-FAKE-001",
+  "source_order_no": "SO-FAKE-001",
+  "customer": "假客户甲（虚构）",
+  "delivery_date": "2026-12-20",
+  "status": "draft",
+  "order_version": "430b2ff14108fd898b9c972b5febf21fcf831034c61341e15dace00f379df9c9",
+  "invalid_reason": "",
+  "lines": [
+    {
+      "product_code": "TEST-TEMP-001",
+      "product_name": "铠装热电偶（假）",
+      "product_model": "WRNK-131",
+      "spec": "K型 Ø6×300mm",
+      "qty": 50.0,
+      "remark": "假订单行1"
+    },
+    {
+      "product_code": "TEST-TEMP-003",
+      "product_name": "铂电阻（假）",
+      "product_model": "WZP-240",
+      "spec": "PT100 Ø6×200mm",
+      "qty": 30.0,
+      "remark": "假订单行2"
+    }
+  ]
+}

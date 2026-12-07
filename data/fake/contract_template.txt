@@ -1,0 +1,5 @@
+产品购销合同（假模板）
+甲方：{{buyer}}
+乙方：{{seller}}
+产品型号：{{model}}，数量：{{qty}}，单价：{{unit_price}} 元
+交货日期：{{delivery_date}}，付款方式：{{payment_terms}}
